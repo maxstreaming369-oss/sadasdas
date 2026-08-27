@@ -1,0 +1,8 @@
+Drop this folder at:
+
+  C:\Users\maxme\Projects\airdog
+
+That is next to pump-arcade, fartpad, etc.
+
+Then copy .env.example to .env.local and paste your RPC / fee wallet.
+Do not put .env.local on GitHub.
